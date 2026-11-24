@@ -22,7 +22,7 @@
 
 🎖️ **Current Status**
 - ✅ Completed national military service (December 1, 2024).
-- Currently growing as a Flutter Developer at Al Manara Holding Group.
+- Currently growing as a SoftWare Engineer at Al Manara Holding Group.
 
 ---
 
