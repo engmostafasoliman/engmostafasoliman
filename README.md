@@ -31,7 +31,7 @@
 **Core Expertise (Mobile Development):**
 - Flutter, Dart, Firebase, Hive, SQLite, State Management (Provider, GetX, Bloc), Payment, 
 
-**Web Development (Vibes):**
+**Web Development :**
 - React, Next.js, TypeScript, JavaScript, HTML5, CSS3
 
 **Backend:**
